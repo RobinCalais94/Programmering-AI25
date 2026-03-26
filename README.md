@@ -1,4 +1,4 @@
-# Programmering – Apple Wars Simulation
+# Programmering – Fruit Wars Simulation
 
 ## 📊 Om projektet
 
